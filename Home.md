@@ -53,7 +53,7 @@ action: enter_room
 room_id: 2
 ```
 Ответ
-```
+```yaml
 ok: True
 game:
   status: pending
